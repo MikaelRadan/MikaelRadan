@@ -34,11 +34,31 @@ An end-to-end London short-term rental pricing engine and 5-tab geospatial web s
   </a>
 </p>
 
-| Core Architecture | Sealed Test Accuracy | Conformal Reliability | Production Verification |
-| :---: | :---: | :---: | :---: |
-| **3-Engine GBDT Ensemble**<br/>`44% XGB · 36% CAT · 20% LGB` | **£108.15 RMSE**<br/>`-38.3% vs. baseline` | **90.6% Coverage**<br/>`27 / 32 boroughs in band` | **£0.000000 Drift**<br/>`3/3 Pytest parity checks` |
+<table>
+  <thead>
+    <tr>
+      <th width="25%" align="center">Model Architecture</th>
+      <th width="25%" align="center">Holdout Performance</th>
+      <th width="25%" align="center">Uncertainty Intervals</th>
+      <th width="25%" align="center">Production Parity</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>3-Engine GBDT Ensemble</strong><br/><sub>44% XGB · 36% CAT · 20% LGB</sub></td>
+      <td align="center"><strong>£108.15 Test RMSE</strong><br/><sub>38.3% lower error vs. baseline</sub></td>
+      <td align="center"><strong>90.6% Conformal Coverage</strong><br/><sub>27 / 32 London boroughs calibrated</sub></td>
+      <td align="center"><strong>£0.000000 Max Drift</strong><br/><sub>3/3 Pytest checks · Live on Cloud</sub></td>
+    </tr>
+  </tbody>
+</table>
 
-[![Live App](https://img.shields.io/badge/Live_App-FastAPI_Cloud-10B981?style=for-the-badge&logo=fastapi&logoColor=white)](https://london-rentpulse-ml.fastapicloud.dev) [![API Docs](https://img.shields.io/badge/API_Docs-Swagger_UI-009688?style=for-the-badge&logo=swagger&logoColor=white)](https://london-rentpulse-ml.fastapicloud.dev/docs) [![Tech Report](https://img.shields.io/badge/Tech_Report-Deep_Dive-9B0E27?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/MikaelRadan/London-RentPulse-ML/blob/main/TECHNICAL_REPORT.md) [![Source Code](https://img.shields.io/badge/Source_Code-GitHub-30363D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MikaelRadan/London-RentPulse-ML)
+<p align="center">
+  <a href="https://london-rentpulse-ml.fastapicloud.dev"><img src="https://img.shields.io/badge/Live%20Web%20Studio-FastAPI%20Cloud-10B981?style=flat&logo=fastapi&logoColor=white" alt="Live Web Studio" /></a>
+  <a href="https://london-rentpulse-ml.fastapicloud.dev/docs"><img src="https://img.shields.io/badge/API%20Docs-Swagger%20UI-009688?style=flat&logo=swagger&logoColor=white" alt="API Docs" /></a>
+  <a href="https://github.com/MikaelRadan/London-RentPulse-ML/blob/main/TECHNICAL_REPORT.md"><img src="https://img.shields.io/badge/Technical%20Report-Deep%20Dive-9B0E27?style=flat&logo=readthedocs&logoColor=white" alt="Technical Report" /></a>
+  <a href="https://github.com/MikaelRadan/London-RentPulse-ML"><img src="https://img.shields.io/badge/Source%20Code-GitHub-30363D?style=flat&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
 
 ---
 
