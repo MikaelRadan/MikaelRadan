@@ -25,33 +25,27 @@ Computer Engineering student focused on building complete, production-ready Mach
 
 An end-to-end London short-term rental pricing engine and 5-tab geospatial web studio unifying **58,971 Airbnb listings**, **Metropolitan Police (MPS) 12-month crime data**, and **ONS 2025 borough demographics** across all 32 official London boroughs.
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://london-rentpulse-ml.fastapicloud.dev" target="_blank">
-        <img src="https://raw.githubusercontent.com/MikaelRadan/London-RentPulse-ML/main/app/static/assets/screenshots/01_live_map.png" alt="London RentPulse ML — Live 32-Borough Map" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://london-rentpulse-ml.fastapicloud.dev" target="_blank">
-        <img src="https://raw.githubusercontent.com/MikaelRadan/London-RentPulse-ML/main/app/static/assets/screenshots/02_price_studio.png" alt="London RentPulse ML — Real-Time Price Studio" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://london-rentpulse-ml.fastapicloud.dev" target="_blank">
+    <img src="https://raw.githubusercontent.com/MikaelRadan/London-RentPulse-ML/main/app/static/assets/screenshots/01_live_map.png" alt="London RentPulse ML — Live 32-Borough Map" width="49%" />
+  </a>
+  <a href="https://london-rentpulse-ml.fastapicloud.dev" target="_blank">
+    <img src="https://raw.githubusercontent.com/MikaelRadan/London-RentPulse-ML/main/app/static/assets/screenshots/02_price_studio.png" alt="London RentPulse ML — Real-Time Price Studio" width="49%" />
+  </a>
+</p>
 
 | Core Architecture | Sealed Test Accuracy | Conformal Reliability | Production Verification |
 | :---: | :---: | :---: | :---: |
 | **3-Engine GBDT Ensemble**<br/>`44% XGB · 36% CAT · 20% LGB` | **£108.15 RMSE**<br/>`-38.3% vs. baseline` | **90.6% Coverage**<br/>`27 / 32 boroughs in band` | **£0.000000 Drift**<br/>`3/3 Pytest parity checks` |
 
-[![Live Web Studio](https://img.shields.io/badge/🚀_Live_Web_Studio-FastAPI_Cloud-10B981?style=for-the-badge)](https://london-rentpulse-ml.fastapicloud.dev) [![Swagger API Docs](https://img.shields.io/badge/📘_Interactive_API_Docs-Swagger_UI-009688?style=for-the-badge)](https://london-rentpulse-ml.fastapicloud.dev/docs) [![Technical Report](https://img.shields.io/badge/📄_Technical_Report-Engineering_Deep_Dive-9B0E27?style=for-the-badge)](https://github.com/MikaelRadan/London-RentPulse-ML/blob/main/TECHNICAL_REPORT.md) [![Source Code](https://img.shields.io/badge/💻_Repository-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/MikaelRadan/London-RentPulse-ML)
+[![Live App](https://img.shields.io/badge/Live_App-FastAPI_Cloud-10B981?style=for-the-badge&logo=fastapi&logoColor=white)](https://london-rentpulse-ml.fastapicloud.dev) [![API Docs](https://img.shields.io/badge/API_Docs-Swagger_UI-009688?style=for-the-badge&logo=swagger&logoColor=white)](https://london-rentpulse-ml.fastapicloud.dev/docs) [![Tech Report](https://img.shields.io/badge/Tech_Report-Deep_Dive-9B0E27?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/MikaelRadan/London-RentPulse-ML/blob/main/TECHNICAL_REPORT.md) [![Source Code](https://img.shields.io/badge/Source_Code-GitHub-30363D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MikaelRadan/London-RentPulse-ML)
 
 ---
 
 ### 🛠️ Tech Stack
 
 **Machine Learning & Data Science**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat) ![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat) ![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat) ![Pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat) ![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat) ![CatBoost](https://img.shields.io/badge/CatBoost-D97706?style=flat) ![Pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
 
 **Backend, Deployment & Interactive UI**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat&logo=leaflet&logoColor=white) ![Apache ECharts](https://img.shields.io/badge/Apache%20ECharts-AA344D?style=flat&logo=apacheecharts&logoColor=white)
